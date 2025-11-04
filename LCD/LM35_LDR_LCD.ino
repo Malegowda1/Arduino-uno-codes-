@@ -28,17 +28,17 @@ void loop()
  lcd.setCursor(0,1);
  if(temp>=20 && temp<=30)
  {
-   lcd.print(string("Temperature Read")+string(temp)+string(\337C)); 
+   lcd.print(string("Temperature Read")+string(temp)+string("\337C")); 
    isdo(1,0,0,0,0);
  }
  else if(temp<=19)
  {
-  lcd.print(string("Temperature Read")+string(temp)+string(\337C)); 
+  lcd.print(string("Temperature Read")+string(temp)+string("\337C")); 
   isdo(0,1,1,0,0);
  }
   else(temp>=30)
  {
-   lcd.print(string("Temperature Read")+string(temp)+string(\337C)); 
+   lcd.print(string("Temperature Read")+string(temp)+string("\337C")); 
    isdo(0,0,0,1,1);
  }
 
