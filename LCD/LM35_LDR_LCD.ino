@@ -36,7 +36,7 @@ void loop()
   lcd.print(string("Temperature Read")+string(temp)+string("\337C")); 
   isdo(0,1,1,0,0);
  }
-  else(temp>=30)
+  else(temp>=31)
  {
    lcd.print(string("Temperature Read")+string(temp)+string("\337C")); 
    isdo(0,0,0,1,1);
