@@ -36,7 +36,7 @@ void loop()
     delay(500);
   }
 //alternate led blinking for 5times
-  for()
+  for(nt j=0;j<5;j++)
   {
     PORTD = 0xaa;//1010 1010
     delay(500);
