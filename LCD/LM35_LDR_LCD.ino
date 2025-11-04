@@ -41,6 +41,8 @@ void loop()
    lcd.print(string("Temperature Read")+string(temp)+string("\337C")); 
    isdo(0,0,0,1,1);
  }
+ delay(100);
+ lcd.clear();
 
 }
   int isdo(int a,int b,int c,int d,int e)
