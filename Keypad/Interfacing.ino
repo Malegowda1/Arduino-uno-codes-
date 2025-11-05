@@ -10,8 +10,8 @@ char keys[rows][cols]={
 {'*','0','#','D'}};
 
 void setup()
-{
-Serial.begin(9600);
+{ 
+  Serial.begin(9600);
 
 }
 
