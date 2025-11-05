@@ -6,6 +6,7 @@ int E2=10;
 int val;
 void setup()
 {
+  analogReference(EXTERNAL);
   pinMode(Relay,OUTPUT);
   for(int i=0;i<8;i++)
     {
