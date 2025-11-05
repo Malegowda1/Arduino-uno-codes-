@@ -1,6 +1,7 @@
 //button = 4
 #include <Servo.h>
 #include <EEPROM.h>
+
 #define pot A0;
 Servo myservo1;
 Servo myservo2;
@@ -19,8 +20,6 @@ void setup()
   myservo2.write(0);
   
 }
-
-
 
 void loop()
 {
