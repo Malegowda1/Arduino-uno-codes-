@@ -18,7 +18,7 @@ void setup()
 void loop()
 {
  first_val=analogRead(A0);
- float milli_volts=(first_val/1024)*5*1000);
+ float milli_volts=(second_val/1024)*5*1000);
  float Celsius=(milli_volts/10)
  lcd1.setCursor(0,1);
  lcd1.print("temp :") 
