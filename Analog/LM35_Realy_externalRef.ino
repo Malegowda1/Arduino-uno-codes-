@@ -25,7 +25,7 @@ void loop()
  dispay2segment(val);
  if(vla>50)
  {
-   digitalWrite(Relay,HIGH);
+   digitalWrite(Relay,HIGH);//We can write digitalWrite to analog pin aswell 
    delay(1000);
  }
   else
