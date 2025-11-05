@@ -1,6 +1,6 @@
 //button = 4
 #include <Servo.h>
-#inlcude <EEPROM.h>
+#include <EEPROM.h>
 #define pot A0;
 Servo myservo1;
 Servo myservo2;
