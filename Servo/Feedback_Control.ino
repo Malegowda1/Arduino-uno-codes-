@@ -34,6 +34,7 @@ void loop()
         feedback=EEPROM.Read(i);
         myservo1.write(angleval);
         myservo2.write(feedback);
-  }
+      }
   
+   }
 }
